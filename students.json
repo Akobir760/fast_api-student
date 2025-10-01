@@ -1,0 +1,16 @@
+[
+    {
+        "id": 2,
+        "first_name": "kimdir",
+        "last_name": "kimdirov",
+        "age": 20,
+        "major": "Economics"
+    },
+    {
+        "id": 3,
+        "first_name": "kimdir3",
+        "last_name": "kimdirov3",
+        "age": 20,
+        "major": "Economics"
+    }
+]
